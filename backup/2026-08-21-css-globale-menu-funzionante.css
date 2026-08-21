@@ -1,0 +1,24 @@
+/* Snapshot CiaoArte — 21 agosto 2026
+   CSS confermato funzionante per il menu mobile Squarespace.
+*/
+
+button[data-test="header-menu-button"] {
+  display: flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  position: relative !important;
+  z-index: 99999 !important;
+}
+
+.header-burger-btn svg,
+.header-menu-toggle svg,
+.header-menu-toggle-button svg {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.header-burger-btn span,
+.header-menu-toggle span {
+  display: block !important;
+}
